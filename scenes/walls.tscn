@@ -1,0 +1,37 @@
+[gd_scene load_steps=4 format=3 uid="uid://dlx55oke2xbwd"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_def3t"]
+normal = Vector2(1, 0)
+distance = 8.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yax5h"]
+normal = Vector2(0, 1)
+distance = 8.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0lpna"]
+normal = Vector2(-1, 0)
+
+[node name="Walls" type="StaticBody2D"]
+
+[node name="LeftWallDraw" type="ColorRect" parent="."]
+offset_right = 8.0
+offset_bottom = 600.0
+
+[node name="TopWallDraw" type="ColorRect" parent="."]
+offset_right = 400.0
+offset_bottom = 8.0
+
+[node name="RightWallDraw" type="ColorRect" parent="."]
+offset_left = 392.0
+offset_right = 400.0
+offset_bottom = 600.0
+
+[node name="LeftWallCollide" type="CollisionShape2D" parent="."]
+shape = SubResource("WorldBoundaryShape2D_def3t")
+
+[node name="TopWallCollide" type="CollisionShape2D" parent="."]
+shape = SubResource("WorldBoundaryShape2D_yax5h")
+
+[node name="RightWallCollide" type="CollisionShape2D" parent="."]
+position = Vector2(392, 0)
+shape = SubResource("WorldBoundaryShape2D_0lpna")

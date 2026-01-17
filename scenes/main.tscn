@@ -1,0 +1,103 @@
+[gd_scene load_steps=7 format=3 uid="uid://dqqdmismi0wka"]
+
+[ext_resource type="PackedScene" uid="uid://bwthlo64pi2gx" path="res://scenes/ball.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://dlx55oke2xbwd" path="res://scenes/walls.tscn" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://be6m7brci0ic2" path="res://scenes/brick.tscn" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://b4yqt20fg36v4" path="res://scenes/paddle.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://ct646kh0lolqu" path="res://scenes/killzone.tscn" id="5_tbgi4"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_tefeu"]
+distance = -168.0
+
+[node name="Main" type="Node2D"]
+
+[node name="Ball" parent="." instance=ExtResource("1_o5qli")]
+position = Vector2(192, 256)
+
+[node name="Walls" parent="." instance=ExtResource("2_0wfyh")]
+
+[node name="Paddle" parent="." instance=ExtResource("4_jyhfs")]
+position = Vector2(192, 544)
+
+[node name="Bricks" type="Node" parent="."]
+
+[node name="Brick2" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(128, 128)
+
+[node name="Brick3" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(256, 128)
+
+[node name="Brick4" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(320, 128)
+
+[node name="Brick5" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(64, 128)
+
+[node name="Brick6" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(192, 96)
+
+[node name="Brick7" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(128, 96)
+
+[node name="Brick8" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(256, 96)
+
+[node name="Brick9" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(320, 96)
+
+[node name="Brick10" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(64, 96)
+
+[node name="Brick11" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(192, 64)
+
+[node name="Brick12" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(128, 64)
+
+[node name="Brick13" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(256, 64)
+
+[node name="Brick14" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(320, 64)
+
+[node name="Brick15" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(64, 64)
+
+[node name="Brick16" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(192, 160)
+
+[node name="Brick17" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(128, 160)
+
+[node name="Brick18" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(256, 160)
+
+[node name="Brick19" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(320, 160)
+
+[node name="Brick20" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(64, 160)
+
+[node name="Brick21" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(192, 192)
+
+[node name="Brick22" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(128, 192)
+
+[node name="Brick23" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(256, 192)
+
+[node name="Brick24" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(320, 192)
+
+[node name="Brick25" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(64, 192)
+
+[node name="Brick" parent="Bricks" instance=ExtResource("3_sugp2")]
+position = Vector2(192, 128)
+
+[node name="Killzone" parent="." instance=ExtResource("5_tbgi4")]
+position = Vector2(80, 432)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone"]
+shape = SubResource("WorldBoundaryShape2D_tefeu")
